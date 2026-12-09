@@ -14,9 +14,7 @@ import type { KitStrings } from "@cloudhal/astro-renderer/kit-words";
 const STRINGS = {
   en: {
     home: "Home",
-    breadcrumb: "Breadcrumb",
     related: "Related posts",
-    pagination: "Pagination",
     newer: "← Newer",
     older: "Older →",
     pageOf: (page: number, pages: number) => `Page ${page} of ${pages}`,
@@ -50,9 +48,7 @@ const STRINGS = {
   },
   tr: {
     home: "Ana sayfa",
-    breadcrumb: "Sayfa yolu",
     related: "İlgili yazılar",
-    pagination: "Sayfalar",
     newer: "← Daha yeni",
     older: "Daha eski →",
     pageOf: (page: number, pages: number) => `Sayfa ${page} / ${pages}`,
@@ -83,9 +79,7 @@ const STRINGS = {
   },
   ja: {
     home: "ホーム",
-    breadcrumb: "パンくずリスト",
     related: "関連記事",
-    pagination: "ページ送り",
     newer: "← 新しい記事",
     older: "古い記事 →",
     pageOf: (page: number, pages: number) => `${pages} ページ中 ${page} ページ`,

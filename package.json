@@ -15,8 +15,8 @@
   },
   "dependencies": {
     "@astrojs/cloudflare": "14.4.11",
-    "@cloudhal/astro-renderer": "^0.21.0",
-    "@cloudhal/cli": "^0.21.0",
+    "@cloudhal/astro-renderer": "^0.21.1",
+    "@cloudhal/cli": "^0.21.1",
     "@cloudhal/core-ts": "^0.21.0",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "7.5.3",
